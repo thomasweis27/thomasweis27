@@ -63,8 +63,7 @@ Click a badge to verify the credential, or see them all on [Credly](https://www.
 
 ### Background
 
-B.A. in Computer Science (Cybersecurity concentration) and B.A. in Music Performance, Wittenberg University.
-Before Shadowscape and 1st Defense CMMC: healthcare security audits and risk assessments (HIPAA and NIST) at Kodiak Solutions and Crowe.
+Before Shadowscape and 1st Defense CMMC, I ran healthcare security audits and risk assessments against HIPAA and NIST at Kodiak Solutions (formerly Crowe Healthcare Risk Consulting). I have a B.A. in Computer Science (with a concentration in cybersecurity) and B.A. in Music Performance from Wittenberg University.
 
 ---
 
