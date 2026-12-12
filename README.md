@@ -39,7 +39,7 @@ Click a badge to verify the credential.
 | [**cybersecurity**](https://github.com/thomasweis27/cybersecurity) | My security portfolio: CTF write-ups, ethical hacking labs, and National Cyber League reports and resources |
 | [**CMMC CCA & CCP study notes**](https://github.com/thomasweis27/cybersecurity/tree/main/Additional%20Resources/Certification%20Notes) | Domain-by-domain notes from preparing for the CMMC CCP and CCA exams, plus Security+ and CySA+ |
 | [**CTF write-ups**](https://github.com/thomasweis27/cybersecurity/tree/main/Additional%20Resources/Ethical%20Hacking%20Projects) | Step-by-step password-cracking walkthroughs with Hashcat (WiFi PMK and Microsoft Office) |
-| [**Password-Manager**](https://github.com/thomasweis27/Password-Manager) | Senior capstone: a desktop password manager using AES-256-GCM encryption and scrypt key derivation (Python/Tkinter) |
+
 
 ### Toolbox
 
@@ -62,4 +62,4 @@ Before Shadowscape and 1st Defense CMMC: healthcare security audits and penetrat
 
 ---
 
-<p align="center"><i>Always happy to talk CMMC, NIST 800-171 or a good CTF challenge.</i></p>
+<p align="center"><i>Always happy to talk CMMC, NIST 800-171, or about a good CTF challenge.</i></p>
